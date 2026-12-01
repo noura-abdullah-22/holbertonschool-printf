@@ -15,6 +15,7 @@ A custom implementation of the C standard library function `printf`, written for
 | %c | a single character |
 | %s | a string ("(null)" if the string is NULL) |
 | %% | a literal percent sign |
+| %d, %i | a signed decimal integer |
 
 ## Behaviour on edge cases (same as printf)
 
@@ -37,6 +38,7 @@ A custom implementation of the C standard library function `printf`, written for
 | main.h | Header: spec_t structure and all prototypes |
 | _printf.c | `_printf` and `handle_spec` |
 | print_functions.c | `print_char`, `print_string`, `print_percent` |
+| print_numbers.c | `print_int` and `print_unsigned_rec` (recursive digit printing) |
 | _putchar.c | Writes one character to stdout with `write` |
 
 ## Compilation
